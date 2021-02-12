@@ -5,9 +5,9 @@ In the fall of 2016, we started planting and preparing our beautiful Common Gard
 
 Our garden includes 18 species (below is the key): 
 
-ACEPEN = Acer pensylvanicum
-ACESPI = Acer spicatum
-ALNINC = Alnus incana
+ACEPEN = Acer pensylvanicum \\
+ACESPI = Acer spicatum \\
+ALNINC = Alnus incana \\
 AMECAN = Amelanchier canadensis
 AROMEL = Aronia meloncarpa
 BETALL = Betula alleghaniensis 
