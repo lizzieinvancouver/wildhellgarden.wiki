@@ -5,31 +5,31 @@ In the fall of 2016, we started planting and preparing our beautiful Common Gard
 
 Our garden includes 18 species (below is the key): 
 
-ACEPEN = Acer pensylvanicum \\
-ACESPI = Acer spicatum \\
-ALNINC = Alnus incana \\
-AMECAN = Amelanchier canadensis
-AROMEL = Aronia meloncarpa
-BETALL = Betula alleghaniensis 
-BETPAP = Betula papyrifera
-BETPOP = Betula populifolia
-DIELON = Diervilla lonicera
-MYRGAL = Myrica gale
-QUEALB = Quercus alba
-QUERUB = Quercus rubra
-SAMRAC = Sambucus racemosa
-SORAME = Sorbus americana
-SPIALB = Spirea alba
-SPITOM = Spirea tomentosa
-VACMYR = Vaccinium myrtelloides
-VIBCAS = Viburnum cassinoides
+* ACEPEN = Acer pensylvanicum 
+* ACESPI = Acer spicatum 
+* ALNINC = Alnus incana 
+* AMECAN = Amelanchier canadensis
+* AROMEL = Aronia meloncarpa
+* BETALL = Betula alleghaniensis 
+* BETPAP = Betula papyrifera
+* BETPOP = Betula populifolia
+* DIELON = Diervilla lonicera
+* MYRGAL = Myrica gale
+* QUEALB = Quercus alba
+* QUERUB = Quercus rubra
+* SAMRAC = Sambucus racemosa
+* SORAME = Sorbus americana
+* SPIALB = Spirea alba
+* SPITOM = Spirea tomentosa
+* VACMYR = Vaccinium myrtelloides
+* VIBCAS = Viburnum cassinoides
 
 We collected seeds from four different sites:
 
-Harvard Forest (HF): 42.531705
-White Mountains (WM): 44.112337
-Second College Grant (GR): 44.794942
-Saint-Hippolyte (SH): 45.932675
+* Harvard Forest (HF): 42.531705
+* White Mountains (WM): 44.112337
+* Second College Grant (GR): 44.794942
+* Saint-Hippolyte (SH): 45.932675
 
 
 # **Major Questions**
