@@ -42,7 +42,7 @@ We collected seeds from four different sites:
 5) Traits: 
 5a) If we see differences in phenology, do we see differences in traits that make sense? So if you have a shorter growing season, you would high higher photosyn rate (aka: high SLA), and end up shorter? Alternatively, they could grow fast and thus be taller when you look at heights over the short period we looked at. 
 5b) Provenance effect of traits.
-5c) Individual-level effects within provenance. 
+5c) Individual-level effects within provenance: Step 1 on this would be to check how many individuals we actually have planted (before even attempting models). 
 
 
 
