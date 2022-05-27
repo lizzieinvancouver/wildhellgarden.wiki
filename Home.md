@@ -72,3 +72,8 @@ bbgetpop <- bbgetpopall[!duplicated(bbgetpopall), ]
 5) Would require some new data cleaning to grab male and female data that we did collect, but cleaned away currently. ... Would be good if we need to add data or a student wants to work on a project!
 6) Traits 1: Run Cat's models with trait data. 
 7) Traits 2: Step 1 on this would be to check how many individuals we actually have planted (before even attempting models). 
+
+Manuscript thoughts ...
+* Multi-species common garden of phenology (especially of many events) is cool and rare. We should publish a paper on this alone. Dan should work on it.
+* Deirdre should analyse the traits for provenance effects, as these could be good data for her traits work (could bolster her paper on east-west phenology x traits)
+* If all that happens then we could decide if we want to do both together (but maybe we're done by then, who knows)
