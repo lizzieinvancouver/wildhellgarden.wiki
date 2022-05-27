@@ -44,7 +44,23 @@ We collected seeds from four different sites:
 5b) Provenance effect of traits.
 5c) Individual-level effects within provenance: Step 1 on this would be to check how many individuals we actually have planted (before even attempting models). 
 
-
-
 Q4 would require some new data cleaning to grab male and female data that we did collect, but cleaned away currently. 
 
+Models for the above:
+1) Intercept only model that Cat already fit. See nointer_threelevelwpop_pheno_ncp.stan for example. Dan, Deirdre and Lizzie think you can interpret the model as follows:
+```
+a_sppop0 # population level offset from species
+a_sp # species level effect
+a_sppop # species level + population level added together
+```
+In Cat's code `pophere` is a unique identifier for population x species (population IDs do not repeat across species) -- so to get the conversion you do something like:
+```
+bbgetpopall <- subset(bb.stan, select=c("spp", "site", "pophere")
+bbgetpop <- bbgetpopall[!duplicated(bbgetpopall), ]
+```
+
+
+
+2) Run the models Ailene ran for her pheno sequences paper but with individual-level (plant in the garden data) ... run one model for each year to start. After that you would make predictions across years. [This is a self-contained project as well as we can tell ... so would be great for someone to pick up and run with ... such as a new student in the lab or a very interested UG.]
+3) 
+3) 
