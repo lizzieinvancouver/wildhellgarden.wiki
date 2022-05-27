@@ -40,8 +40,8 @@ We collected seeds from four different sites:
 3) How do early phenophase durations relate to later phenophases?
 4) (Within-species focus here): What percentage (and absolute length) of the season do individuals devote to flowering and fruiting? Do individuals invested more in growth, invest less in reproduction? (As of May 2022, less interest in this).
 5) What are the phenological differences in male and female flowers (only dieocious and monocieous species ... but many of our species are `perfect')
-6) Traits: Step 1 here is look for provenance effect of traits. 
-7) Traits: Individual-level effects within provenance.
+6) Traits 1: Step 1 here is look for provenance effect of traits. 
+7) Traits 2: Individual-level effects within provenance.
 
 What are our biological expectations?
 * If there is a population level effect is latitudinal or just for range edges? 
@@ -50,7 +50,7 @@ What are our biological expectations?
 * If we see differences in phenology, do we see differences in traits that make sense? So if you have a shorter growing season, you would high higher photosyn rate (aka: high SLA), and end up shorter? Alternatively, they could grow fast and thus be taller when you look at heights over the short period we looked at. 
 * If we see an effect of year: can it be explained by the different years of climate that we had?
 
-**Visualizations -- MUST DO: **
+**Visualizations -- must do**
 * Plot model-estimated date for each event for each species: x-axis is site (organized south to north) and the Y axis is data ... group by species and event.
 
 Models for the above:
