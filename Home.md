@@ -41,8 +41,8 @@ We collected seeds from four different sites:
 4) (Within-species focus here): What percentage (and absolute length) of the season do individuals devote to flowering and fruiting? Do individuals invested more in growth, invest less in reproduction? (As of May 2022, less interest in this).
 5) What are the phenological differences in male and female flowers (only dieocious and monocieous species ... but many of our species are `perfect')
 6) Traits: 
-6) a: Step 1 here is look for provenance effect of traits. 
-6) b: Individual-level effects within provenance.
+7) 6a: Step 1 here is look for provenance effect of traits. 
+8) 6b: Individual-level effects within provenance.
 
 What are our biological expectations?
 * If there is a population level effect is latitudinal or just for range edges? 
@@ -51,12 +51,12 @@ What are our biological expectations?
 * If we see differences in phenology, do we see differences in traits that make sense? So if you have a shorter growing season, you would high higher photosyn rate (aka: high SLA), and end up shorter? Alternatively, they could grow fast and thus be taller when you look at heights over the short period we looked at. 
 * If we see an effect of year: can it be explained by the different years of climate that we had?
 
-Visualizations:
-1) Plot model-estimated date for each event for each species: x-axis is site (organized south to north) and the Y axis is data ... group by species and event.
-2) 
+**Visualizations -- MUST DO: **
+* Plot model-estimated date for each event for each species: x-axis is site (organized south to north) and the Y axis is data ... group by species and event.
+
 Models for the above:
-0) Visualize the data first! If you think you see anything, run an rstanarm model.... (logit nested model).  
-1) Intercept only model that Cat already fit. See nointer_threelevelwpop_pheno_ncp.stan for example. Dan, Deirdre and Lizzie think you can interpret the model as follows:
+1) Visualize the data first! If you think you see anything, run an rstanarm model.... (logit nested model).  
+2) Intercept only model that Cat already fit. See nointer_threelevelwpop_pheno_ncp.stan for example. Dan, Deirdre and Lizzie think you can interpret the model as follows:
 ```
 a_sppop0 # population level offset from species
 a_sp # species level effect
@@ -68,10 +68,8 @@ bbgetpopall <- subset(bb.stan, select=c("spp", "site", "pophere")
 bbgetpop <- bbgetpopall[!duplicated(bbgetpopall), ]
 ```
 
-
-
-2) Run the models Ailene ran for her pheno sequences paper but with individual-level (plant in the garden data) ... run one model for each year to start. After that you would make predictions across years. [This is a self-contained project as well as we can tell ... so would be great for someone to pick up and run with ... such as a new student in the lab or a very interested UG.]
-3) Is a follow-up of Question 2. 
-4) Would require some new data cleaning to grab male and female data that we did collect, but cleaned away currently. ... Would be good if we need to add data or a student wants to work on a project!
-5a) Run Cat's models with trait data. 
-5b) Step 1 on this would be to check how many individuals we actually have planted (before even attempting models). 
+3) Run the models Ailene ran for her pheno sequences paper but with individual-level (plant in the garden data) ... run one model for each year to start. After that you would make predictions across years. [This is a self-contained project as well as we can tell ... so would be great for someone to pick up and run with ... such as a new student in the lab or a very interested UG.]
+4) Is a follow-up of Question 2. 
+5) Would require some new data cleaning to grab male and female data that we did collect, but cleaned away currently. ... Would be good if we need to add data or a student wants to work on a project!
+6) 6a: Run Cat's models with trait data. 
+7) 6b: Step 1 on this would be to check how many individuals we actually have planted (before even attempting models). 
