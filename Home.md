@@ -40,9 +40,8 @@ We collected seeds from four different sites:
 3) How do early phenophase durations relate to later phenophases?
 4) (Within-species focus here): What percentage (and absolute length) of the season do individuals devote to flowering and fruiting? Do individuals invested more in growth, invest less in reproduction? (As of May 2022, less interest in this).
 5) What are the phenological differences in male and female flowers (only dieocious and monocieous species ... but many of our species are `perfect')
-6) Traits: 
-7) 6a: Step 1 here is look for provenance effect of traits. 
-8) 6b: Individual-level effects within provenance.
+6) Traits: Step 1 here is look for provenance effect of traits. 
+7) Traits: Individual-level effects within provenance.
 
 What are our biological expectations?
 * If there is a population level effect is latitudinal or just for range edges? 
@@ -71,5 +70,5 @@ bbgetpop <- bbgetpopall[!duplicated(bbgetpopall), ]
 3) Run the models Ailene ran for her pheno sequences paper but with individual-level (plant in the garden data) ... run one model for each year to start. After that you would make predictions across years. [This is a self-contained project as well as we can tell ... so would be great for someone to pick up and run with ... such as a new student in the lab or a very interested UG.]
 4) Is a follow-up of Question 2. 
 5) Would require some new data cleaning to grab male and female data that we did collect, but cleaned away currently. ... Would be good if we need to add data or a student wants to work on a project!
-6) 6a: Run Cat's models with trait data. 
-7) 6b: Step 1 on this would be to check how many individuals we actually have planted (before even attempting models). 
+6) Traits 1: Run Cat's models with trait data. 
+7) Traits 2: Step 1 on this would be to check how many individuals we actually have planted (before even attempting models). 
