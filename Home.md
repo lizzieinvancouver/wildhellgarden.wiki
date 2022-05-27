@@ -35,9 +35,16 @@ We collected seeds from four different sites:
 
 
 # **Major Questions**
-1) We are most interested in understanding the inter vs intra-specific variation among and within species across all major phenophases and across all interphenophase durations. 
+1) We are most interested in understanding the inter vs intra-specific variation among and within species across all major phenophases and across all interphenophase durations. (Are there provenance differences in phenology)?
 2) How do early phenophase durations relate to later phenophases?
-3) (Within-species focus here): What percentage of the season do individuals devote to flowering and fruiting?
-   a) Do individuals invested more in growth, invest less in reproduction?
-   b) Do individuals that have earlier flower budburst dates invest less in reproduction and have ``cheaper'' flowers/fruits?
-4) Traits?? 
+3) (Within-species focus here): What percentage (and absolute length) of the season do individuals devote to flowering and fruiting? Do individuals invested more in growth, invest less in reproduction? (As of May 2022, less interest in this).
+4) What are the phenological differences in male and female flowers (only dieocious and monocieous species ... but many of our species are `perfect')
+5) Traits: 
+5a) If we see differences in phenology, do we see differences in traits that make sense? So if you have a shorter growing season, you would high higher photosyn rate (aka: high SLA), and end up shorter? Alternatively, they could grow fast and thus be taller when you look at heights over the short period we looked at. 
+5b) Provenance effect of traits.
+5c) Individual-level effects within provenance. 
+
+
+
+Q4 would require some new data cleaning to grab male and female data that we did collect, but cleaned away currently. 
+
