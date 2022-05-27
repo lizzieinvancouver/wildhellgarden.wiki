@@ -35,18 +35,17 @@ We collected seeds from four different sites:
 
 
 # **Major Questions**
+0) What was survivorship across species and populations? 
 1) We are most interested in understanding the inter vs intra-specific variation among and within species across all major phenophases and across all interphenophase durations. (Are there provenance differences in phenology)?
 2) How do early phenophase durations relate to later phenophases?
 3) (Within-species focus here): What percentage (and absolute length) of the season do individuals devote to flowering and fruiting? Do individuals invested more in growth, invest less in reproduction? (As of May 2022, less interest in this).
 4) What are the phenological differences in male and female flowers (only dieocious and monocieous species ... but many of our species are `perfect')
-5) Traits: 
-5a) If we see differences in phenology, do we see differences in traits that make sense? So if you have a shorter growing season, you would high higher photosyn rate (aka: high SLA), and end up shorter? Alternatively, they could grow fast and thus be taller when you look at heights over the short period we looked at. 
-5b) Provenance effect of traits.
-5c) Individual-level effects within provenance: Step 1 on this would be to check how many individuals we actually have planted (before even attempting models). 
-
-Q4 would require some new data cleaning to grab male and female data that we did collect, but cleaned away currently. 
+5) Traits: If we see differences in phenology, do we see differences in traits that make sense? So if you have a shorter growing season, you would high higher photosyn rate (aka: high SLA), and end up shorter? Alternatively, they could grow fast and thus be taller when you look at heights over the short period we looked at. 
+5a) Step 1 here is look for provenance effect of traits. 
+5b) Individual-level effects within provenance.
 
 Models for the above:
+0) Visualize the data first! If you think you see anything, run an rstanarm model.... (logit nested model).  
 1) Intercept only model that Cat already fit. See nointer_threelevelwpop_pheno_ncp.stan for example. Dan, Deirdre and Lizzie think you can interpret the model as follows:
 ```
 a_sppop0 # population level offset from species
@@ -62,5 +61,7 @@ bbgetpop <- bbgetpopall[!duplicated(bbgetpopall), ]
 
 
 2) Run the models Ailene ran for her pheno sequences paper but with individual-level (plant in the garden data) ... run one model for each year to start. After that you would make predictions across years. [This is a self-contained project as well as we can tell ... so would be great for someone to pick up and run with ... such as a new student in the lab or a very interested UG.]
-3) 
-3) 
+3) Is a follow-up of Question 2. 
+4) Would require some new data cleaning to grab male and female data that we did collect, but cleaned away currently. ... Would be good if we need to add data or a student wants to work on a project!
+5a) Run Cat's models with trait data. 
+5b) Step 1 on this would be to check how many individuals we actually have planted (before even attempting models). 
