@@ -37,7 +37,7 @@ We collected seeds from four different sites:
 # **Major Questions**
 1) We are most interested in understanding the inter vs intra-specific variation among and within species across all major phenophases and across all interphenophase durations. 
 2) How do early phenophase durations relate to later phenophases?
-3) What percentage of the season do individuals devote to flowering and fruiting?
+3) (Within-species focus here): What percentage of the season do individuals devote to flowering and fruiting?
    a) Do individuals invested more in growth, invest less in reproduction?
    b) Do individuals that have earlier flower budburst dates invest less in reproduction and have ``cheaper'' flowers/fruits?
 4) Traits?? 
